@@ -1,0 +1,3 @@
+# Reproduce
+
+`scripts/south-africa-law/runner/cc_runner.py` in the lexifina repository. It lists the Court's year collections through the DSpace REST API (`/server/api/discover/search/objects?scope=<collection>`), reads each item's metadata (`dc.date.judgment`, `dc.identifier.citation`, `dc.identifier.casenumber`), downloads the judgment's `TEXT` bundle bitstream, and commits one file per judgment with `Decision-date` / `Decision-date-basis` / `Citation` / `Case-number` / `Source` / `Text-source` trailers. One request at a time, at least one second apart. Judgments without a date or a text layer, and protected cases, are held (listed in the runner's `state.json`).
