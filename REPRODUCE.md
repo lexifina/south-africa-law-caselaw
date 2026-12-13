@@ -1,2 +1,3 @@
 # Reproduce
 
+Supreme Court of Appeal: `scripts/zacaselaw/` in the lexifina repository. `sca_list.py` reads the Court's judgment categories on https://www.supremecourtofappeal.org.za (jDownloads, ten items per page), `sca_fetch.py` downloads each judgment and keeps only the PDF's text layer (pdftotext), `sca_build.py` appends one commit per judgment with `Decision-date` / `Decision-date-basis` / `Citation` / `Case-number` / `Source` / `Source-status` / `Text-source` trailers. The date is the one in the Court's listing title, else the hand-down or delivery date printed on the judgment; items with neither, and protected cases, are held.
