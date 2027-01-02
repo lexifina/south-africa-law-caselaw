@@ -6,6 +6,8 @@
   "history": "in-force",
   "in_force_trailer": "Decision-date",
   "corpus": "za/national/caselaw",
-  "coverage": "4,535 decisions of the Constitutional Court and the Supreme Court of Appeal, one file and one commit each, dated the day decided",
-  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+  "coverage": "4,911 decisions, 15 November 1985 to 11 December 2026, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE.",
+  "record_to": "2026-12-11",
+  "history_from": "1985-11-15"
 }
